@@ -45,6 +45,7 @@
 
 ## Example projects 
 - [Facebook Messenger DevKit](https://github.com/olegakbarov/facebook-messenger-devkit) - Node.js setup for rapid development for Facebook Messenger Platform
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) - WhatsApp commerce example that extracts order items and delivery addresses through optional OpenAI function calling.
 
 ## Chatbot Platforms and Channels
 - [Facebook messenger](https://developers.facebook.com/docs/messenger-platform)

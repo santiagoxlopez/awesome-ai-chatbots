@@ -14,6 +14,8 @@
 - [Phind](https://www.phind.com/) - Phind is an intelligent search engine and assistant for programmers. Phind is smart enough to proactively ask you questions to clarify its assumptions and to browse the web (or your codebase) when it needs additional context. With our new VS Code extension.
 
   
+- [Seb AI](https://sebaioffical.lovable.app/) - AI assistant for text, images, web search and coding help.
+
 ## Chatbot design
 - [Botsociety](https://botsociety.io) - Design and preview your chabot before actually building it.
 
